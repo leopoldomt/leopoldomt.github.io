@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="Hambúrguer">
+  <!-- ilustração própria para a aula (2026-12-03) -->
+  <ellipse cx="200" cy="318" rx="170" ry="14" fill="#e5e7eb"/>
+  <!-- pão de baixo -->
+  <path d="M40 262 h320 a0 0 0 0 1 0 0 v12 a32 32 0 0 1 -32 32 h-256 a32 32 0 0 1 -32 -32 z" fill="#d97706"/>
+  <!-- carne -->
+  <rect x="34" y="214" width="332" height="48" rx="24" fill="#7c2d12"/>
+  <!-- queijo -->
+  <path d="M30 200 h340 l-24 22 l-26 -10 l-30 26 l-26 -16 l-40 30 l-30 -24 l-34 22 l-30 -24 l-32 18 l-30 -22 l-24 10 z" fill="#facc15"/>
+  <!-- tomate -->
+  <rect x="44" y="180" width="312" height="24" rx="12" fill="#dc2626"/>
+  <!-- alface -->
+  <path d="M28 182 q20 -22 40 0 q20 -22 40 0 q20 -22 40 0 q20 -22 40 0 q20 -22 40 0 q20 -22 40 0 q20 -22 40 0 q20 -22 40 0 q20 -22 24 0 z" fill="#16a34a"/>
+  <!-- pão de cima -->
+  <path d="M36 170 c0 -100 328 -100 328 0 z" fill="#f59e0b"/>
+  <path d="M36 170 c0 -100 328 -100 328 0" fill="none" stroke="#b45309" stroke-width="4"/>
+  <g fill="#fef3c7">
+    <ellipse cx="130" cy="110" rx="9" ry="5" transform="rotate(-20 130 110)"/>
+    <ellipse cx="180" cy="92" rx="9" ry="5" transform="rotate(10 180 92)"/>
+    <ellipse cx="235" cy="98" rx="9" ry="5" transform="rotate(-10 235 98)"/>
+    <ellipse cx="280" cy="120" rx="9" ry="5" transform="rotate(25 280 120)"/>
+    <ellipse cx="160" cy="135" rx="9" ry="5" transform="rotate(5 160 135)"/>
+    <ellipse cx="215" cy="130" rx="9" ry="5" transform="rotate(-25 215 130)"/>
+    <ellipse cx="95" cy="145" rx="9" ry="5" transform="rotate(15 95 145)"/>
+    <ellipse cx="300" cy="150" rx="9" ry="5" transform="rotate(-5 300 150)"/>
+  </g>
+</svg>
