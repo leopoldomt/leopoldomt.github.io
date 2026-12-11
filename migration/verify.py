@@ -56,8 +56,18 @@ check('lmt.jpg' in home, 'Home: missing profile image')
 check('Room C012' in home, 'Home: missing office')
 check('selected publications' in home, 'Home: missing selected publications')
 latest_news = max(Path('_news').glob('*.md'))
-latest_title = re.search(r'^title:\s*(.+)$', latest_news.read_text(), re.M).group(1).strip('\"\'')
-check(latest_title in unescape(home), 'Home: missing latest news')
+# Titled news show their title on the homepage; inline (untitled) news show
+# their body, so check the opening words of the body text instead.
+_, front, body = latest_news.read_text().split('---', 2)
+title_match = re.search(r'^title:\s*(.+)$', front, re.M)
+if title_match:
+    latest_text = title_match.group(1).strip().strip('\"\'')
+else:
+    plain = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', body)
+    plain = re.sub(r'[*_`]', '', plain)
+    latest_text = ' '.join(plain.split()[:8])
+home_text = ' '.join(re.sub(r'<[^>]+>', ' ', unescape(home)).split())
+check(latest_text in home_text, f'Home: missing latest news ({latest_news.name})')
 check(any(urljoin(origin + '/', c) == origin + '/' for c in home_parser.canonicals), 'Home: missing production canonical URL')
 check('/al-folio/' not in home, 'Home: leaked starter baseurl')
 check('Albert Einstein' not in home + pubs, 'Leaked starter identity')
