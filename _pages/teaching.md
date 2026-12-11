@@ -11,6 +11,30 @@ nav_order: 5
 
 Organize your courses by years, topics, or universities, however you like! -->
 
+### 2026.2
+
+-   [Advanced Topics in Programming Languages 3: Program Analysis](https://in1080.github.io/) (Graduate course)
+
+### 2026.1
+
+-   [Advanced Topics in Programming Languages 2: Software Product Lines](https://in1046.github.io/) (Graduate course)
+
+### 2025.2
+
+-   [Compilers](https://if688.github.io) (Computer Science & Computer Engineering)
+
+### 2025.1
+
+-   [Compilers](https://if688.github.io) (Computer Science & Computer Engineering)
+
+### 2024.2
+
+-   [Compilers](https://if688.github.io) (Computer Science & Computer Engineering)
+
+### 2024.1
+
+-   [Compilers](https://if688.github.io) (Computer Science & Computer Engineering)
+
 ### 2023.2
 
 -   [Compilers](https://if688.github.io) (Computer Science & Computer Engineering)
