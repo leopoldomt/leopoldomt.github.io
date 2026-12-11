@@ -7,6 +7,9 @@ nav: true
 ---
 ### 2026
 
+* [Editorial Board Member, Journal of the Brazilian Computer Society (JBCS)](https://journals-sol.sbc.org.br/index.php/jbcs/)
+* [Editorial Board Member, Journal of Software Engineering Research and Development (JSERD)](https://journals-sol.sbc.org.br/index.php/jserd/index)
+* [Guest Editor](https://www.journals.elsevier.com/science-of-computer-programming) (with [Maurice ter Beek](https://fmt.isti.cnr.it/~mtbeek/)), [Science of Computer Programming (SCP) Special Issue on SBMF 2025](https://www.journals.elsevier.com/science-of-computer-programming)
 * [PC Member, 48th International Conference on Software Engineering (ICSE) [Research track & NIER track]](https://conf.researchr.org/home/icse-2026)
 * [PC Member, 41st IEEE/ACM International Conference on Automated Software Engineering (ASE) [Research track]](https://conf.researchr.org/track/ase-2026/ase-2026-research-track)
 * [PC Member, Brazilian Symposium on Software Engineering (SBES)](https://cbsoft.sbc.org.br/2026/pt/symposiums/sbes/pesquisa/call/)
@@ -14,7 +17,7 @@ nav: true
 ### 2025
 
 * [PC Chair (with Silvia Vergilio), Research Track of the Brazilian Symposium on Software Engineering (SBES)](https://cbsoft.sbc.org.br/2025/sbes/pesquisa/?lang=en)
-* [PC Chair (with Maurice ter Beek), Research Track of the Brazilian Symposium on Formal Methods (SBMF)](https://sbmf2025.ufrpe.br/)
+* [PC Chair](https://sbmf2025.ufrpe.br/) (with [Maurice ter Beek](https://fmt.isti.cnr.it/~mtbeek/)), [Research Track of the Brazilian Symposium on Formal Methods (SBMF)](https://sbmf2025.ufrpe.br/)
 * [PC Member, 47th International Conference on Software Engineering (ICSE) [Research track & NIER track]](https://conf.researchr.org/home/icse-2025)
 * [PC Member, 40th IEEE/ACM International Conference on Automated Software Engineering (ASE) [Research track]](https://conf.researchr.org/committee/ase-2025/ase-2025-papers-program-committee)
 * [PC Member, ACM International Systems and Software Product Line Conference (SPLC)](https://2025.splc.net/)
