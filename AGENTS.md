@@ -125,6 +125,25 @@ need a diff/consistency check rather than a full site rebuild. Keep generated ou
 dependencies, and caches out of commits; do not overwrite historical migration
 evidence with routine build output. `AGENTS.md` is already excluded from the site.
 
+## Routine content updates
+
+News, publications, students, service, teaching, photo, and biography updates
+follow this loop:
+
+1. The owner supplies the content; rough notes are fine. Ask when a fact is
+   missing (dates, venues, names, links) instead of filling it in.
+2. Create a task branch from an up-to-date `master`, make the edits, run the
+   production build and `migration/verify.py`, and share the preview URL so
+   the owner can review the change before a PR.
+3. With the owner's approval, push the branch and open a PR to `master`, then
+   watch its checks. Each push or PR needs its own approval.
+4. The owner merges the PR on GitHub. Agents do not merge.
+5. After the merge, verify the publish run, the Pages deployment, and the live
+   URLs (see below). Then sync local `master` and delete the merged branch.
+
+Several small updates may share one PR. The owner may make typo-sized fixes
+directly on GitHub; these publish without a preview.
+
 ## Deployment and rollback
 
 - `master` contains source; `gh-pages` contains generated output. Do not manually
