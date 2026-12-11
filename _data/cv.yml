@@ -1,8 +1,181 @@
----
-- title: General Information
-  type: map
-  contents:
-  - name: Full Name
-    value: Leopoldo Teixeira
-  - name: Languages
-    value: Portuguese, English, Spanish, German
+# Curriculum vitae rendered at /cv/ by al_folio_cv (RenderCV format).
+# Sources: the owner's Lattes CV (export of 2026-12-11) and this site's
+# students, service and teaching pages. Keep the detailed lists on those pages;
+# this file summarizes them and links back.
+cv:
+  name: Leopoldo Teixeira
+  label: Associate Professor, Centro de Informática (CIn), Universidade Federal de Pernambuco (UFPE)
+  location: Recife, Brazil
+  email: lmt@cin.ufpe.br
+  website: https://leopoldomt.github.io
+  summary: >-
+    Associate professor at the [Informatics Center (CIn)](https://www.cin.ufpe.br/) of the
+    Federal University of Pernambuco, where I lead the
+    [Software Testing and Analysis Research](https://star.cin.ufpe.br/) group and have
+    headed the Graduate Program in Computer Science since May 2023. My research focuses on
+    strong foundations for software quality and productivity: software product lines and
+    configurable systems, refactoring, formal methods, software testing, and mobile development.
+
+  sections:
+    Experience:
+      - position: Associate Professor
+        company: Centro de Informática (CIn), Universidade Federal de Pernambuco (UFPE)
+        location: Recife, Brazil
+        start_date: 2025-08
+        highlights:
+          - Head of the Software Testing and Analysis Research (STAR) group.
+      - position: Assistant Professor
+        company: Centro de Informática (CIn), Universidade Federal de Pernambuco (UFPE)
+        location: Recife, Brazil
+        start_date: 2014-08
+        end_date: 2025-08
+      - position: CAPES–Alexander von Humboldt Experienced Research Fellow
+        company: Chair of Software Engineering, Universität des Saarlandes
+        location: Saarbrücken, Germany
+        start_date: 2022-02
+        end_date: 2023-01
+        highlights:
+          - Variability analysis over time and space, hosted by [Sven Apel](https://www.se.cs.uni-saarland.de/apel/index.php).
+      - position: Assistant Professor
+        company: Departamento de Estatística e Informática (DEINFO), Universidade Federal Rural de Pernambuco (UFRPE)
+        location: Recife, Brazil
+        date: 2014
+        summary: April–August 2014
+      - position: Researcher
+        company: Centro de Informática (CIn), Universidade Federal de Pernambuco (UFPE)
+        location: Recife, Brazil
+        date: 2014
+        summary: April–August 2014
+      - position: Lecturer, Information Systems
+        company: Centro Universitário Maurício de Nassau
+        location: Recife, Brazil
+        start_date: 2013-08
+        end_date: 2014-04
+      - position: Visiting Researcher
+        company: Generative Software Development Lab, University of Waterloo
+        location: Waterloo, Canada
+        start_date: 2012-12
+        end_date: 2013-03
+        highlights:
+          - Evolution of software product lines, hosted by [Krzysztof Czarnecki](https://uwaterloo.ca/waterloo-intelligent-systems-engineering-lab/people-profiles/krzysztof-czarnecki).
+
+    Education:
+      - institution: Universidade Federal de Pernambuco (UFPE)
+        area: Computer Science
+        degree: PhD
+        location: Recife, Brazil
+        start_date: 2010
+        end_date: 2014
+        highlights:
+          - "Thesis: _Safe Evolution of Software Product Lines and Sets of Product Lines_."
+          - Advisor [Paulo Borba](https://pauloborba.github.io); co-advisor [Rohit Gheyi](http://www.dsc.ufcg.edu.br/~rohit/). CNPq scholarship.
+      - institution: Universidade Federal de Pernambuco (UFPE)
+        area: Computer Science
+        degree: MSc
+        location: Recife, Brazil
+        start_date: 2008
+        end_date: 2010
+        highlights:
+          - "Dissertation: _Verification and Refactoring of Configuration Knowledge for Software Product Lines_."
+          - Advisor [Paulo Borba](https://pauloborba.github.io); co-advisor [Rohit Gheyi](http://www.dsc.ufcg.edu.br/~rohit/). CNPq scholarship.
+      - institution: Escola Politécnica de Pernambuco, Universidade de Pernambuco (UPE)
+        area: Computer Engineering
+        degree: BEng
+        location: Recife, Brazil
+        start_date: 2002
+        end_date: 2007
+
+    Academic Interests:
+      - name: Software Engineering
+        keywords:
+          - Software product lines and configurable systems
+          - Refactoring
+          - Formal methods
+          - Software testing
+          - Mobile development
+
+    Administrative Roles:
+      - bullet: "**Head**, Graduate Program in Computer Science, CIn-UFPE (May 2023 – present)"
+      - bullet: "**Deputy Head**, Graduate Program in Computer Science, CIn-UFPE (Aug 2020 – Jan 2022)"
+
+    Honors and Awards:
+      - title: Distinguished Paper, SAST 2026
+        awarder: Brazilian Symposium on Systematic and Automated Software Testing
+        date: 2026
+        summary: _Evaluating Shaker for Flaky Test Detection in Python Projects_, with Gabriela Leal and Denini Silva. The paper also received the Distinguished Artifact Award at the CBSoft 2026 Artifact Festival.
+      - title: Distinguished Reviewer, ICSE 2026
+        awarder: International Conference on Software Engineering
+        date: 2026
+      - title: Distinguished Artifact Award, OOPSLA 2024
+        awarder: ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications
+        date: 2024
+        summary: _On the Expressive Power of Languages for Static Variability_.
+      - title: Distinguished Reviewer Award, SPLC 2024
+        awarder: ACM International Systems and Software Product Line Conference
+        date: 2024
+      - title: CNPq Research Productivity Fellowship (PQ-2)
+        awarder: Brazilian National Council for Scientific and Technological Development (CNPq)
+        date: 2021
+      - title: Best Reviewer Award, SPLC 2020
+        awarder: International Systems and Software Product Line Conference
+        date: 2020
+      - title: CAPES–Humboldt Research Fellowship for Experienced Researchers
+        awarder: CAPES and Alexander von Humboldt Foundation
+        date: 2020
+      - title: Distinguished Reviewer Award, SPLC 2018
+        awarder: International Systems and Software Product Line Conference
+        date: 2018
+      - title: Distinguished PC Member Award, SBCARS 2018
+        awarder: Brazilian Symposium on Software Components, Architectures, and Reuse
+        date: 2018
+      - title: Second Best Paper, SBES 2011
+        awarder: Brazilian Computer Society (SBC)
+        date: 2011
+        summary: _Safe Composition of Configuration Knowledge-based Software Product Lines_.
+      - title: Honored by graduating classes (14 times)
+        awarder: Graduating classes at CIn-UFPE
+        date: 2015
+        summary: Named class patron, commencement speaker (_paraninfo_), or honored professor between 2015 and 2025.
+
+    Research Projects:
+      - bullet: "**Principal investigator**, Tool Support for the Evolution of Software Product Lines, CNPq (2017–2020)"
+      - bullet: "**Coordinator**, university extension project on a mobile app to improve the management of micro and small businesses in Pernambuco's garment cluster, UFPE (2018)"
+
+    Supervision:
+      - bullet: "**PhD:** 4 completed (2019–2026); 4 in progress, 1 of them co-advised"
+      - bullet: "**MSc:** 17 completed (2016–2025); 6 in progress"
+      - bullet: "**Undergraduate final projects:** 27 completed; **specialization monographs:** 29 completed"
+      - bullet: "Names, thesis titles, and current positions on the [students](/students/) page"
+
+    Teaching:
+      - bullet: "**Compilers** (undergraduate, Computer Science and Computer Engineering), 2015–2025"
+      - bullet: "**Algorithms and Data Structures** (undergraduate, Information Systems), 2014–2016"
+      - bullet: "**Programming for Android Devices** and **Advanced Topics on Programming for Mobile Devices** (undergraduate electives), 2015–2020"
+      - bullet: "**Graduate courses:** Software Testing (2020), Advanced Topics in Programming Languages: Software Product Lines (2026) and Program Analysis (2026), Seminars for Graduate Students (course administrator, 2023–present)"
+      - bullet: "Semester-by-semester list on the [teaching](/teaching/) page"
+
+    Professional Service:
+      - bullet: "**Editorial boards:** Journal of the Brazilian Computer Society (JBCS, 2026–); Journal of Software Engineering Research and Development (JSERD, 2026–)"
+      - bullet: "**Guest editor:** Science of Computer Programming special issue on SBMF 2025 (with Maurice ter Beek, 2026); Empirical Software Engineering special issue on Software Product Lines and Variability-rich Systems (2021)"
+      - bullet: "**Conference chair:** ACM International Conference on the Foundations of Software Engineering (FSE 2024)"
+      - bullet: "**Program chair:** SBES Research Track (2025), SBMF Research Track (2025), VaMoS (2024), SBES Insightful Ideas and Emerging Results Track (2024), SBES Tools Track (2023), CTIC-ES (2022), SBCARS (2019), ETMF (2018), FOSD (2016)"
+      - bullet: "**Other organizing roles:** SPLC Tutorials Chair (2021), SPLC Tools & Demos Chair (2019), ETMF Local Chair (2017), SPLC Publicity Chair (2016)"
+      - bullet: "**Program committees:** including ICSE, ASE, SPLC, GPCE, ICST, ICSME (NIER), EASE, VaMoS, CIbSE, SBES, SBCARS, SBMF, and SBLP"
+      - bullet: "Year-by-year list on the [service](/service/) page"
+
+    Invited Talks:
+      - bullet: "Invited speaker, 5th International Workshop on Variability and Evolution of Software-Intensive Systems (VariVolution), Graz, Austria (2022)"
+
+    Publications and Profiles:
+      - bullet: "Full list on the [publications](/publications/) page"
+      - bullet: "[Google Scholar](https://scholar.google.com/citations?user=kCcCrNMAAAAJ) · [DBLP](https://dblp.org/pid/62/8372.html) · [ORCID](https://orcid.org/0000-0002-6154-1666) · [Lattes](http://lattes.cnpq.br/2117651910340729)"
+
+    Languages:
+      - language: Portuguese
+        fluency: Native
+      - language: English
+        fluency: Fluent
+      - language: Spanish
+        fluency: Intermediate reading, basic speaking
+      - language: German
+        fluency: Basic

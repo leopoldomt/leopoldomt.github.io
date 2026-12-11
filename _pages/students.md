@@ -9,6 +9,7 @@ nav: true
 ### Current PhD Students
 
 * Karine Galdino Maia Gomes
+* Leonardo de Souza Lima (co-advised with [Breno Miranda](https://www.cin.ufpe.br/~bafm/))
 * Rodrigo José Sarmento Peixoto
 * Thayonara de Pontes Alves
 
