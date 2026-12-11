@@ -8,9 +8,7 @@ nav: true
 
 ### Current PhD Students
 
-* Jairo Raphael Moreira Correia de Souza
 * Karine Galdino Maia Gomes
-* Rodrigo dos Santos Lima
 * Rodrigo José Sarmento Peixoto
 * Thayonara de Pontes Alves
 
@@ -25,6 +23,10 @@ nav: true
 
 ### Past students
 
+*   [Jairo Raphael Moreira Correia de Souza](https://www.linkedin.com/in/jairo-raphael-souza-502b2b21/). _Taming Exception Handling: Mining Anti-Patterns, Understanding Bugs, and Recommending Handlers_. (PhD 2026, co-advised with [Baldoino Fonseca](https://sites.google.com/a/ic.ufal.br/baldoino/))
+    * As of December 2026: Data Engineer @ [Encora](https://www.encora.com/)
+*   Rodrigo dos Santos Lima. _Understanding and Detecting Harmful Code_. (PhD 2026, co-advised with [Baldoino Fonseca](https://sites.google.com/a/ic.ufal.br/baldoino/))
+    * As of December 2026: CTO @ [PortSync](https://portsync.com.br); selected for an Assistant Professor position in Computer Science @ [UFCA](https://www.ufca.edu.br/cursos/graduacao/ciencia-da-computacao/)
 *   [Nayse da Silva Fagundes](https://www.linkedin.com/in/nayse/). _Evaluating LLMs for Multimodal GUI Test Generation in Android Applications_. (MSc 2025)
     * As of February 2026: AI/ML Researcher @ [Instituto de Ciência e Tecnologia Itaú (ICTi)](https://www.icti.org.br)
 *   [Tayná Larissa Fischer Vieira](https://www.linkedin.com/in/tayn%C3%A1-larissa-fischer-vieira-b4b93a98/). _A Framework of Memoization and Variational Lift using Interpreters_. (MSc 2025, co-advised with [Vander Alves](https://cic.unb.br/~valves/))
@@ -37,6 +39,7 @@ nav: true
     * As of July 2025: Principal Security Consultant @ [NCC Group](https://www.nccgroupplc.com/)
 *   [Thiago Mael de Castro](https://www.linkedin.com/in/thiago-castro-b3a1914/). _A Machine-Verified Theory of Commuting Strategies for Product-Line Reliability Analysis_. (PhD 2019, co-advised with [Vander Alves](https://cic.unb.br/~valves/))
     * As of July 2025: Software Engineer @ [Systems Development Center - Brazilian Army](http://www.cds.eb.mil.br)
+*   Wellyson Fernando Nunes Souza. _eSuporte: Uma Proposta de Melhoria do Sistema de Chamados Focado no Usuário no Âmbito de Uma Instituição Federal de Educação_. (MSc 2021)
 *   [Pedro Henrique Sousa de Moraes](https://www.linkedin.com/in/pedro-henrique-0411b213b/). _Willow: A Tool for Interactive Data Structures and Algorithms Visualization_. (MSc 2020)
     * As of July 2025: Senior Software Engineer @ [Sinch](https://www.sinch.com/)
 *   [Thayonara de Pontes Alves](https://www.linkedin.com/in/thayonara-alves-ba6b09148/). _Porting the Software Product Line Refinement Theory to the Coq proof assistant: A Case Study_. (MSc 2020)
